@@ -1,0 +1,15 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "hpews",
+  "category": "deploy",
+  "schema": {
+    "columns": [
+      {
+        "name": "pfxPassword",
+        "valueType": "secret",
+        "labelKey": "plugin.hpews.deploy.pfxPassword.label",
+        "secret": true
+      }
+    ]
+  }
+}

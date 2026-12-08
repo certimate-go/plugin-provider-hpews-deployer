@@ -1,0 +1,9 @@
+{
+  "plugin.hpews.name": "HP 嵌入式 Web 服务器",
+  "plugin.hpews.description": "通过嵌入式 Web 服务器为 HP 打印机安装 HTTPS 证书。",
+  "plugin.hpews.access.serverUrl.label": "服务地址",
+  "plugin.hpews.access.username.label": "用户名",
+  "plugin.hpews.access.password.label": "密码",
+  "plugin.hpews.access.allowInsecureConnections.label": "跳过 TLS 证书校验",
+  "plugin.hpews.deploy.pfxPassword.label": "PKCS#12 密码（留空自动生成）"
+}

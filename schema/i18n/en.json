@@ -1,0 +1,9 @@
+{
+  "plugin.hpews.name": "HP Embedded Web Server",
+  "plugin.hpews.description": "Install an HTTPS certificate on an HP printer using Embedded Web Server.",
+  "plugin.hpews.access.serverUrl.label": "Server URL",
+  "plugin.hpews.access.username.label": "Username",
+  "plugin.hpews.access.password.label": "Password",
+  "plugin.hpews.access.allowInsecureConnections.label": "Skip TLS certificate verification",
+  "plugin.hpews.deploy.pfxPassword.label": "PKCS#12 password (auto-generated when empty)"
+}
