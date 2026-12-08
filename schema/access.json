@@ -1,0 +1,45 @@
+{
+  "schemaVersion": "form/v1",
+  "provider": "hpews",
+  "category": "access",
+  "schema": {
+    "columns": [
+      {
+        "name": "serverUrl",
+        "valueType": "text",
+        "labelKey": "plugin.hpews.access.serverUrl.label",
+        "required": true,
+        "inputType": "url",
+        "validateWhen": [
+          {
+            "field": "serverUrl",
+            "op": "ne",
+            "values": [
+              ""
+            ],
+            "validator": "url"
+          }
+        ]
+      },
+      {
+        "name": "username",
+        "valueType": "text",
+        "labelKey": "plugin.hpews.access.username.label",
+        "default": "admin"
+      },
+      {
+        "name": "password",
+        "valueType": "secret",
+        "labelKey": "plugin.hpews.access.password.label",
+        "required": true,
+        "secret": true
+      },
+      {
+        "name": "allowInsecureConnections",
+        "valueType": "switch",
+        "labelKey": "plugin.hpews.access.allowInsecureConnections.label",
+        "default": false
+      }
+    ]
+  }
+}
